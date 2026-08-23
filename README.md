@@ -4,18 +4,40 @@ A portable engineering skill pack for AI coding agents. Each skill is a focused 
 
 ## Included skills
 
+### Core Engineering & Systems
 | Skill | Primary use | Typical companions |
 | --- | --- | --- |
 | `engineering` | Discovery, requirements, scope, planning, and project documentation. | `architecture`, `testing`, `handoff` |
 | `architecture` | Boundaries, data flow, repository structure, and architectural decisions. | `engineering`, `security`, `database` |
 | `security` | Threat modeling, trust boundaries, auth, secrets, uploads, and AI safety. | `backend`, `database`, `devops` |
 | `backend` | APIs, integrations, retries, caching, webhooks, and payment workflows. | `security`, `database`, `testing` |
-| `frontend` | UI states, component composition, accessibility, responsive behavior, and performance. | `backend`, `testing` |
+| `frontend` | UI states, component composition, accessibility, responsive behavior, and performance. | `eyutheme`, `emil-design-eng`, `animate` |
 | `database` | Schemas, constraints, query plans, transactions, migrations, backups, and recovery. | `backend`, `devops`, `testing` |
 | `testing` | Test strategy, deterministic fixtures, failure analysis, and code review. | Every implementation skill |
 | `devops` | CI/CD, containers, release safety, observability, and operational recovery. | `security`, `database`, `testing` |
 | `handoff` | Precise transfer of context, files, verification, risks, and next actions. | Every multi-session task |
 | `skill-creator` | Authoring, packaging, evaluating, and maintaining skills. | `testing`, `handoff` |
+
+### Design Engineering & UI Craft
+| Skill | Primary use | Typical companions |
+| --- | --- | --- |
+| `eyutheme` | Joel's EyuTheme design system, 24 luxury themes, 5-tier surface hierarchy, tokens. | `frontend`, `emil-design-eng`, `prototype` |
+| `emil-design-eng` | Emil Kowalski's craft philosophy, invisible details, tactile component feel, review tables. | `animate`, `eyutheme`, `review-animations` |
+| `apple-design` | Apple interface & fluid motion principles (WWDC, fluid gestures, spring physics). | `animate`, `emil-design-eng` |
+| `pick-ui-library` | Choosing trusted, battle-tested UI primitives (Radix, Base UI, Bits UI, Sonner, Vaul). | `frontend`, `emil-design-eng` |
+| `prototype` | Rapid interactive UI component prototyping with multi-variant live switchers. | `eyutheme`, `emil-design-eng`, `animate` |
+| `write-swift` | Modern Swift 6 engineering, value types, actor isolation, concurrency, Swift Testing. | `apple-design`, `testing` |
+
+### Animation, Motion & Interaction
+| Skill | Primary use | Typical companions |
+| --- | --- | --- |
+| `animate` | Building animations from scratch, custom bezier curves, durations, GPU properties. | `emil-design-eng`, `review-animations` |
+| `animate-expo` | React Native & Expo fluid animations using Reanimated, gesture handlers, and haptics. | `animate`, `apple-design` |
+| `animation-vocabulary` | Precise motion vocabulary (anticipation, damping, overshoot, inertia, follow-through). | `animate`, `emil-design-eng` |
+| `ask-sonner` | Sonner toast notification library setup, styling, recipes, and edge-case handling. | `frontend`, `emil-design-eng` |
+| `find-animation-opportunities` | Auditing UI to discover high-value motion opportunities and flag non-animating actions. | `improve-animations`, `animate` |
+| `improve-animations` | Auditing codebase animations and generating prioritized, actionable upgrade plans. | `find-animation-opportunities`, `animate` |
+| `review-animations` | Strict animation reviews using structured Before/After comparison tables. | `emil-design-eng`, `animate` |
 
 ## Installation
 

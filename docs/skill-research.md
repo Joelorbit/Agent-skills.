@@ -1,14 +1,14 @@
-# Skill-pack design research
+#Skill-pack design research
 
 This refactor was informed by current public guidance for portable Agent Skills and by the discovery model used by skills registries.
 
-| Source | Relevant pattern | Applied change |
-| --- | --- | --- |
-| [1] | Start from real tasks and corrections, keep skills coherent, prefer defaults, expose gotchas, and use progressive disclosure. | Reworked each skill around a focused default workflow, decision rules, gotchas, and a small core file. |
-| [2] | Skill metadata is discovered before the body; detail and bundled resources should load on demand; prescriptiveness should match operational fragility. | Strengthened activation descriptions, moved EyuTheme detail to a reference, and separated flexible engineering guidance from exact safety controls. |
-| [3] | Skills are folders containing instructions, scripts, and resources; progressive disclosure and deterministic scripts improve scale and reliability. | Added a deterministic pack validator and documented the `SKILL.md`, `references/`, `scripts/`, and `templates/` contract. |
-| [4] | Evaluation should use realistic prompts, varied phrasing, edge cases, observable assertions, and comparison against a baseline or previous version. | Added evaluation guidance to `skill-creator` and made validation a documented repository step. |
-| [5] | Registry distribution favors portable packages, simple installation, clear metadata, and compatibility across multiple coding agents. | Removed machine-specific paths, documented clone and registry installation, and added explicit portability rules. |
+| Source | Relevant pattern                                                                                                                                       | Applied change                                                                                                                                      |
+| ------ | ------------------------------------------------------------------------------------------------------------------------------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [1]    | Start from real tasks and corrections, keep skills coherent, prefer defaults, expose gotchas, and use progressive disclosure.                          | Reworked each skill around a focused default workflow, decision rules, gotchas, and a small core file.                                              |
+| [2]    | Skill metadata is discovered before the body; detail and bundled resources should load on demand; prescriptiveness should match operational fragility. | Strengthened activation descriptions, moved EyuTheme detail to a reference, and separated flexible engineering guidance from exact safety controls. |
+| [3]    | Skills are folders containing instructions, scripts, and resources; progressive disclosure and deterministic scripts improve scale and reliability.    | Added a deterministic pack validator and documented the `SKILL.md`, `references/`, `scripts/`, and `templates/` contract.                           |
+| [4]    | Evaluation should use realistic prompts, varied phrasing, edge cases, observable assertions, and comparison against a baseline or previous version.    | Added evaluation guidance to `skill-creator` and made validation a documented repository step.                                                      |
+| [5]    | Registry distribution favors portable packages, simple installation, clear metadata, and compatibility across multiple coding agents.                  | Removed machine-specific paths, documented clone and registry installation, and added explicit portability rules.                                   |
 
 ## Design decisions
 

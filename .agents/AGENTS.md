@@ -52,6 +52,19 @@ Use the most specific skill that applies. Skills may compose; when they overlap,
 | `devops` | Change CI/CD, containers, deployments, observability, Git workflows, or runtime operations. |
 | `handoff` | Transfer work between agents or sessions without losing context or verification state. |
 | `skill-creator` | Create, revise, package, or validate an agent skill. |
+| `eyutheme` | Design and implement interfaces using Joel's EyuTheme design system, 24 luxury themes, and semantic tokens. |
+| `emil-design-eng` | Apply Emil Kowalski's design engineering philosophy on UI polish, component feel, and compounding craft. |
+| `animate` | Build an animation from scratch, choosing the correct curve, duration, properties, and interruption behavior. |
+| `animate-expo` | Build fluid animations for React Native and Expo using Reanimated, gesture handlers, and haptics. |
+| `animation-vocabulary` | Use precise animation and motion vocabulary for communicating and implementing UI interactions. |
+| `apple-design` | Apply Apple interface design and fluid motion principles distilled from WWDC for web and native apps. |
+| `ask-sonner` | Work with the Sonner toast notification library, setup, styling, recipes, and common issue fixes. |
+| `find-animation-opportunities` | Search UI codebases for high-value animation opportunities while identifying what should NOT animate. |
+| `improve-animations` | Audit all animations in a codebase and generate prioritized, actionable improvement plans. |
+| `pick-ui-library` | Select trusted, battle-tested UI component libraries and headless primitives instead of hand-rolling widgets. |
+| `prototype` | Build multiple interactive variations of a UI component with a live switcher for rapid iteration. |
+| `review-animations` | Review UI animations strictly against design engineering standards using a structured Before/After table. |
+| `write-swift` | Write modern Swift code covering value types, Swift 6 concurrency, API design, and Swift Testing. |
 
 ## Definition of done
 

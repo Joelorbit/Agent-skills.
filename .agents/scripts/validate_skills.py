@@ -94,7 +94,7 @@ def main() -> int:
         for line_no, line in enumerate(text.splitlines(), 1):
             if "file:///" in line or "/home/" in line:
                 failures.append(f"{prefix}:{line_no}: non-portable local filesystem reference")
-            if re.search(r"(?:sk-|AKIA|BEGIN (?:RSA|OPENSSH|EC) PRIVATE KEY|password\s*[:=])", line, re.I):
+            if re.search(r"(?:(?<![a-zA-Z])sk-[a-zA-Z0-9]{15,}|AKIA|BEGIN (?:RSA|OPENSSH|EC) PRIVATE KEY|password\s*[:=])", line, re.I):
                 warnings.append(f"{prefix}:{line_no}: review possible credential-like text")
 
     registry_text = REGISTRY.read_text(encoding="utf-8") if REGISTRY.exists() else ""
